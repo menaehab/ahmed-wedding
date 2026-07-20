@@ -64,6 +64,9 @@
     /* ================= HERO ================= */
     .hero {
       min-height: 100vh;
+      width: 100%;
+      max-width: none;
+      margin: 0;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -595,6 +598,23 @@
       animation: fadeUp .8s ease forwards;
     }
 
+    /* ================= FOOTER ================= */
+    footer {
+      text-align: center;
+      padding: 4rem 1.5rem 3rem;
+    }
+
+    footer .display {
+      font-size: 1.8rem;
+      color: var(--gold-light);
+      margin-bottom: .5rem;
+    }
+
+    footer p {
+      font-size: .85rem;
+      opacity: .6;
+    }
+
     .copyright {
       position: relative;
       display: inline-block;
@@ -627,23 +647,6 @@
 
     .copyright:hover::after {
       transform: scaleX(1);
-    }
-
-    /* ================= FOOTER ================= */
-    footer {
-      text-align: center;
-      padding: 4rem 1.5rem 3rem;
-    }
-
-    footer .display {
-      font-size: 1.8rem;
-      color: var(--gold-light);
-      margin-bottom: .5rem;
-    }
-
-    footer p {
-      font-size: .85rem;
-      opacity: .6;
     }
 
     @media (prefers-reduced-motion: reduce) {
