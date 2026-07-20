@@ -195,7 +195,7 @@
       height: 34px;
       background: linear-gradient(180deg, var(--gold), transparent);
       margin: 0 auto;
-      animation: pulseLine 2s ease-in-out infinite;
+      animation: scrollMove 2s ease-in-out infinite;
     }
 
     @keyframes fadeUp {
@@ -742,7 +742,15 @@
       <div class="hero-date">الأربعاء ٢٩ يوليو</div>
     </div>
 
-    <div class="scroll-hint" aria-hidden="true"><span></span></div>
+
+
+    <div class="scroll-hint" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 5v14M19 12l-7 7-7-7" />
+      </svg>
+    </div>
+
   </section>
 
   <!-- ================= AYAH ================= -->
@@ -798,7 +806,7 @@
           </svg>
         </div>
         <h3>المكان</h3>
-        <p>قاعة أسايد<br>قفط، قنا</p>
+        <p>قاعة أسياد<br>قفط، قنا</p>
         <a class="map-btn" href="https://www.google.com/maps?q=26.006189,32.809917" target="_blank" rel="noopener">فتح
           الموقع على الخريطة</a>
       </div>
